@@ -9,9 +9,9 @@
 #define LED_SECONDARY_PIN     NRF_GPIO_PIN_MAP(1, 25)
 #define LED_STATE_ON          1
 
-// BTN0 P1.26 (DFU), BTN1 P1.09 (DFU + BTN1 -> OTA)
+// SW2 P0.09 (DFU)
 #define BUTTONS_NUMBER        1
-#define BUTTON_1              NRF_GPIO_PIN_MAP(3, 7)
+#define BUTTON_1              NRF_GPIO_PIN_MAP(0, 9)
 #define BUTTON_DFU            BUTTON_1
 #define BUTTON_PULL           NRF_GPIO_PIN_PULLUP
 

@@ -29,7 +29,7 @@
 #define UF2_PRODUCT_NAME       "MinewSemi ME54BS13-DK"
 #define UF2_VOLUME_LABEL       "ME54DK-BOOT"
 #define UF2_BOARD_ID           "ME54BS13-DK"
-#define UF2_INDEX_URL          "https://store.minewsemi.com/product/nrf54lm20a-me54bs13-bluetooth-module-mx54be13-development-board/"
+#define UF2_INDEX_URL          "https://store.minewsemi.com/product/nrf54lm20a-me54bs13-bluetooth-module-mx54be13-development-board"
 
 //--------------------------------------------------------------------+
 // BLE OTA
